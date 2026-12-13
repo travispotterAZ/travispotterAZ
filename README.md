@@ -1,6 +1,6 @@
 # Hi, I'm Travis
 
-I'm a Computer Science & Engineering senior at the University of Arizona (graduating Spring 2027), from Whistler, BC. I build cloud and distributed systems and the infrastructure that keeps them reliable: test pipelines, CI/CD, authentication and deployment.
+I'm a Computer Science & Engineering senior at the University of Arizona (graduating Spring 2027). I build cloud and distributed systems and the infrastructure that keeps them reliable: test pipelines, CI/CD, authentication and deployment.
 
 This past summer I was an E2E Automation & CI Intern at Metronomics, where I cut our end-to-end test suite's runtime from about 17 minutes to under 5 while growing it from 111 to 182 tests.
 
